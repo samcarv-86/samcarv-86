@@ -12,7 +12,6 @@ projetos de instalações elétricas, BIM/IFC, orçamentos e documentos técnico
 - Instalações elétricas de baixa e média tensão
 - BIM e IFC
 - Automação de documentos técnicos (Markdown → LaTeX/abnTeX2)
-- Simulação de circuitos e ensino de engenharia elétrica
 - Robótica e automação
 - Simulação de circuitos e ensino de ciências exatas e engenharia (STEM)
 
